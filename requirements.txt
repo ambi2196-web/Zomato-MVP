@@ -1,3 +1,7 @@
 pandas
 datasets
 pydantic
+pyarrow
+streamlit
+google-generativeai
+python-dotenv
